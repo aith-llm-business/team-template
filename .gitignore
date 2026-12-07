@@ -1,0 +1,18 @@
+# окружение и секреты
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node
+node_modules/
+
+# системное
+.DS_Store
+.idea/
+.vscode/
